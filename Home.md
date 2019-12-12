@@ -53,8 +53,28 @@
 
 ***
 
+![03](https://user-images.githubusercontent.com/49510461/70687803-8576af80-1cf3-11ea-8f7f-8786aa276079.png)
+![04](https://user-images.githubusercontent.com/49510461/70687926-dd151b00-1cf3-11ea-8f0e-2eb7bd4b466b.png)
+
 ***
+단어장 메인 페이지를 개발하였습니다. 상단의 메인페이지 로고 / 중앙의 이미지를 누르면 해당하는 링크로 이동합니다.
+
+***
+
+![05](https://user-images.githubusercontent.com/49510461/70687998-0cc42300-1cf4-11ea-8af3-37d391a27136.png)
+![06](https://user-images.githubusercontent.com/49510461/70688045-25ccd400-1cf4-11ea-8afa-f1e8336cfabe.png)
+
+
+***
+각각 고교 영어1,2 페이지 입니다. 현재 네이버 영단어장에 저장되어있는 단어 데이터를 그대로 DB에 옮겨왔습니다.
+
+***
+
 
 
 # AAR
 
+***
+
+
+***
