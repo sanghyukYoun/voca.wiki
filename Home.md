@@ -58,15 +58,46 @@
 
 ***
 단어장 메인 페이지를 개발하였습니다. 상단의 메인페이지 로고 / 중앙의 이미지를 누르면 해당하는 링크로 이동합니다.
+메인 중앙에는 직접 제작한 홈페이지 및 프로그램을 소개하는 간단한 동영상이 자동재생 됩니다.
 
 ***
 
 ![05](https://user-images.githubusercontent.com/49510461/70687998-0cc42300-1cf4-11ea-8af3-37d391a27136.png)
 ![06](https://user-images.githubusercontent.com/49510461/70688045-25ccd400-1cf4-11ea-8afa-f1e8336cfabe.png)
 
+***
+각각 고교 영어1,2 페이지 입니다. 현재 네이버 영단어장에 저장되어있는 단어 데이터를 그대로 DB에 옮겨와서 홈페이지 실행 시 자동으로 데이터가 표출되도록 하였습니다.
 
 ***
-각각 고교 영어1,2 페이지 입니다. 현재 네이버 영단어장에 저장되어있는 단어 데이터를 그대로 DB에 옮겨왔습니다.
+
+![A](https://user-images.githubusercontent.com/49510461/70688762-d7203980-1cf5-11ea-8516-f7d4da251918.JPG)
+![B](https://user-images.githubusercontent.com/49510461/70689151-d4721400-1cf6-11ea-8aee-6900dbe355f2.JPG)
+
+
+***
+(좌측부터 단어장 조회, 등록 페이지 순)
+좌측이 기존 페이지고, 우측이 UI를 살짝 손본 페이지입니다. css를 수정 한 뒤에 단어 입력/수정/삭제 기능이 정상적으로 작동되지 않던 문제도 수정하였습니다.
+
+***
+![07](https://user-images.githubusercontent.com/49510461/70688343-ea7ed500-1cf4-11ea-8e98-659e8f03584f.png)
+
+***
+단어장 조회 페이지에서 프로그램 다운 버튼을 누르면 다운로드 되도록 하였습니다.
+
+***
+
+![08](https://user-images.githubusercontent.com/49510461/70688551-68db7700-1cf5-11ea-974d-5c7583d9dc02.png)
+![09](https://user-images.githubusercontent.com/49510461/70688556-6b3dd100-1cf5-11ea-8c9b-56396d08c4c1.png)
+
+***
+프로그램 압축파일 내부입니다. 기존에 java application으로 구동되던 영단어 테스트 프로그램을 exe 실행파일로 변환하고 사용방법을 같이 넣어놨습니다.
+
+***
+
+![10](https://user-images.githubusercontent.com/49510461/70688665-a2ac7d80-1cf5-11ea-9a9d-f79affb1606e.png)
+
+***
+프로그램(vocaword.exe) 실행 화면입니다. 등록되어있던 단어 기반으로 테스트를 진행하고, 틀렸을 시 해당 단어를 3번 재입력해서 복습해야하는 구조입니다.
 
 ***
 
